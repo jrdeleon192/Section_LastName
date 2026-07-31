@@ -1,0 +1,1 @@
+print(" Hi Sir!, my name is John Paul R. De leon and I hope to have alot of fun in your class! ^_^ ")
